@@ -1,8 +1,18 @@
-# Nepal Demographic Atlas
+# Nepal Demographic Atlas — Global Context
 
 An interactive, browser-based data dashboard of Nepal's caste and ethnic communities. Includes a 50-year national population timeline (1971–2021) and four caste/ethnicity census snapshots (1991, 2001, 2011, 2021), with profiles, absolute and indexed trends, population shares, search, ranking, and CSV export.
 
 **Coverage:** The dashboard describes people enumerated within Nepal. It does not include global diaspora or NRNA membership. The 2021 census separately recorded 2,190,592 absentee household members living abroad; this is not a comprehensive global ethnic-population count.
+
+## Global population comparison (2025–2026)
+
+The opening section compares 237 countries and areas using paired July 2025 and July 2026 populations from UN World Population Prospects 2024 (medium variant), before the existing Nepal census explorer. Users can rank by population, absolute increase, percentage increase and absolute decrease; choose a region, search and sort the country table, compare any other country/area against Nepal, and export the filtered dataset. The global estimates are not equivalent to official Nepal census counts.
+
+- [UN World Population Prospects 2024](https://population.un.org/wpp/)
+- [StatisticsTimes country population table](https://www.statisticstimes.com/demographics/countries-by-population.php)
+- [World population projections](https://www.worldometers.info/world-population/world-population-projections/)
+
+The global period is July 2025 to July 2026, rather than a calendar-year estimate. Net change is 2026 minus 2025 population; growth rate is net change divided by the 2025 population. Separately published world totals are 8,231,613,070 and 8,300,678,396 respectively; summed rounded individual country/area values differ by only a few people. All original Nepal census methodology and exclusions remain in place.
 
 ## Usage
 
