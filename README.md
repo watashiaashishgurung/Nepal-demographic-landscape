@@ -1,6 +1,6 @@
 # Nepal Demographic Atlas
 
-An interactive, browser-based data dashboard of Nepal's caste and ethnic communities. It uses official 2011 and 2021 census data, with historical counts for six selected communities (2001–2021).
+An interactive, browser-based data dashboard of Nepal's caste and ethnic communities. Includes a 50-year national population timeline (1971–2021) and four caste/ethnicity census snapshots (1991, 2001, 2011, 2021), with profiles, absolute and indexed trends, population shares, search, ranking, and CSV export.
 
 **Coverage:** The dashboard describes people enumerated within Nepal. It does not include global diaspora or NRNA membership. The 2021 census separately recorded 2,190,592 absentee household members living abroad; this is not a comprehensive global ethnic-population count.
 
@@ -14,7 +14,12 @@ To host on GitHub Pages, select **Settings → Pages → Deploy from a branch �
 
 - [National Population and Housing Census 2021: Caste/Ethnicity Report](https://censusnepal.cbs.gov.np/results/files/result-folder/Caste%20Ethnicity_report_NPHC_2021.pdf)
 - [Nepal statistical tables, Census 2011](https://giwmscdnone.gov.np/media/app/public/36/posts/1695537893_38.pdf#page=68)
-- [National Population Report 2017](https://nepalindata.com/media/resources/bulkuploaded/National_Population_Report_2017_Eng_Jan18.pdf#page=113)
-- [2021 Census National Report](https://censusnepal.cbs.gov.np/results/files/result-folder/National%20Report_English.pdf#page=18)
+- [2001 census CBS Table 16](https://docs.censusnepal.cbs.gov.np/Documents/2d3c863e-2745-43be-b041-9eb8f9a36dcb.pdf)
+- [Asia-Pacific Population Journal (1997), Table 2: 1991 ethnic composition, sourced from CBS (1993)](https://www.unescap.org/sites/default/d8files/APPJ-Vol-12-No-2.pdf#page=43)
+- [CBS demographic tables (national sex totals)](https://giwmscdnone.gov.np/media/app/public/36/posts/1695537672_28.pdf#page=24)
+- [2021 Census National Report](https://censusnepal.cbs.gov.np/results/files/result-folder/National%20Report_English.pdf#page=22)
 
 Census category definitions may change between years. Population counts are not estimates of worldwide diaspora populations.
+
+
+The national historical series includes six census totals. The ethnicity tables begin in 1991; no ethnic counts are extrapolated backwards. Each table reconciles to its published denominator: 18,491,097 (1991), 22,736,934 (2001), 26,494,504 (2011), 29,164,578 (2021). The 2001 official national series reports 23,151,423, so 2001 ethnicity shares intentionally use the smaller table base. Community sex-disaggregated counts are unavailable for 1991 in the source used; missing values are left blank. Historical spellings and selected label variants are matched, but counts are not harmonized for category splits or reclassification.
